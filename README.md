@@ -1,16 +1,19 @@
-## Hi there 👋
+<h1 align="center">Salut 👋, moi c'est Simon</h1>
+<h3 align="center">💻 Développeur passionné par la technologie et l'apprentissage continu.</h3>
 
-<!--
-**SimonLejeune/SimonLejeune** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🌱 J'apprends actuellement **VueJS / Python**
+- 👨‍💻 Tous mes projets sont disponibles sur mon GitHub
+- 💪 Je travaille sur : /
+- 🎯 Objectif : devenir un meilleur développeur chaque jour
 
-Here are some ideas to get you started:
+### 🛠️ Langages et outils
+Flutter | Swift | HTML | CSS | JavaScript | Git | Github Action | CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Fun fact
+J'aime résoudre des problèmes et créer des projets utiles.
+
+### 📫 Me contacter
+- LinkedIn : [Simon-Lejeune](https://www.linkedin.com/in/simon-lejeune/)
+- Email : [simon.lejeune@epitech.eu](simon.lejeune@epitech.eu)
+
+⭐ N'hésite pas à regarder mes projets !
